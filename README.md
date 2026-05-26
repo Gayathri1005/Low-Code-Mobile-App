@@ -56,4 +56,4 @@ The main objective of this project is to simplify mobile app development by prov
 
 ## Author
 
-Nithesha
+Gayathri
